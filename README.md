@@ -1,6 +1,6 @@
 ## Hi there 👋<div align="center">
  
-# Hi, I'm Carl
+# Hi, I'm Carl Vincent 
  
 **Aspiring Software Developer · Nueva Ecija, Philippines**
  
@@ -15,18 +15,17 @@
 I enjoy building simple, clean websites and learning something new every day.
  
 ### Skills
-`HTML` `CSS` `JavaScript` `Git`
+`HTML` `CSS` `Java` `Git`
  
 ### Currently
-- 🔭 Working on my portfolio website
-- 🌱 Learning JavaScript
+- 👨‍💻 Working on my portfolio website
+- 👨‍💻 Learning Java Programming Language
  
 ### Projects
 | Project | Description |
 |---------|-------------|
-| [My Portfolio](https://github.com/yourusername/portfolio) | Personal website |
-| [To-Do App](https://github.com/yourusername/todo) | Simple task tracker |
- 
+| [My Portfolio](https://github.com/yourusername/portfolio) 
+
 <div align="center">
  
 ⭐ Thanks for visiting!
