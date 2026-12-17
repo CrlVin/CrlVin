@@ -28,7 +28,7 @@ I enjoy building simple, clean websites and learning something new every day.
  Check my landing page below.
  
 </div>
- [👉 View my landing page](https://crlvin.github.io)
+  View my landing page ⬇️ (https://crlvin.github.io)
 
 <!--
 **CrlVin/CrlVin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
