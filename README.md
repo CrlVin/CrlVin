@@ -4,7 +4,7 @@
  
 **Aspiring Software Developer · Nueva Ecija, Philippines**
  
-<a href="https://github.com/yourusername"><img src="https://img.shields.io/badge/GitHub-yourusername-black?logo=github" alt="GitHub"></a>
+<a href="https://github.com/CrlVin"><img src="https://img.shields.io/badge/GitHub-yourusername-black?logo=github" alt="GitHub"></a>
 <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-contact-blue?logo=gmail&logoColor=white" alt="Email"></a>
  
 </div>
