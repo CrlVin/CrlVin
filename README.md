@@ -24,15 +24,15 @@ I enjoy building simple, clean websites and learning something new every day.
 ### Projects
 | Project | Description |
 |---------|-------------|
-| [My Portfolio](https://github.com/yourusername/portfolio) 
-Check this out!
+| [My Portfolio] | | Check this out! |(https://github.com/yourusername/portfolio) 
+
 
 <div align="center">
  
  Thanks for visiting!
  
 </div>
- rw
+ 
 
 <!--
 **CrlVin/CrlVin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
