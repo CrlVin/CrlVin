@@ -21,15 +21,11 @@ I enjoy building simple, clean websites and learning something new every day.
 - 👨‍💻 Working on my portfolio website
 - 👨‍💻 Learning Java Programming Language
  
-### Projects
-| Project | Description |
-|---------|-------------|
-| [My Portfolio] | | Check this out! |(https://github.com/yourusername/portfolio) 
-
-
+#
 <div align="center">
  
  Thanks for visiting!
+ Check my landing page below.
  
 </div>
  
